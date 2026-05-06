@@ -1,0 +1,470 @@
+[
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "admin",
+        "importPath": "django.contrib",
+        "description": "django.contrib",
+        "isExtraImport": true,
+        "detail": "django.contrib",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "render",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "get_object_or_404",
+        "importPath": "django.shortcuts",
+        "description": "django.shortcuts",
+        "isExtraImport": true,
+        "detail": "django.shortcuts",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "get_asgi_application",
+        "importPath": "django.core.asgi",
+        "description": "django.core.asgi",
+        "isExtraImport": true,
+        "detail": "django.core.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "staticfiles_storage",
+        "importPath": "django.contrib.staticfiles.storage",
+        "description": "django.contrib.staticfiles.storage",
+        "isExtraImport": true,
+        "detail": "django.contrib.staticfiles.storage",
+        "documentation": {}
+    },
+    {
+        "label": "static",
+        "importPath": "django.templatetags.static",
+        "description": "django.templatetags.static",
+        "isExtraImport": true,
+        "detail": "django.templatetags.static",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "static",
+        "importPath": "django.conf.urls.static",
+        "description": "django.conf.urls.static",
+        "isExtraImport": true,
+        "detail": "django.conf.urls.static",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "EcommerceConfig",
+        "kind": 6,
+        "importPath": "ECommerce.apps",
+        "description": "ECommerce.apps",
+        "peekOfCode": "class EcommerceConfig(AppConfig):\n    name = 'ECommerce'",
+        "detail": "ECommerce.apps",
+        "documentation": {}
+    },
+    {
+        "label": "Category",
+        "kind": 6,
+        "importPath": "ECommerce.models",
+        "description": "ECommerce.models",
+        "peekOfCode": "class Category(models.Model):\n    name = models.CharField(max_length=50)\n    def __str__(self):\n        return self.name\nclass Product(models.Model):\n    name = models.CharField(max_length=100)\n    price = models.DecimalField(max_digits=6, decimal_places=2)\n    description = models.TextField()\n    category = models.ForeignKey(Category, on_delete=models.CASCADE, null=True)\n    image = models.CharField(max_length=255, blank=True, null=True)",
+        "detail": "ECommerce.models",
+        "documentation": {}
+    },
+    {
+        "label": "Product",
+        "kind": 6,
+        "importPath": "ECommerce.models",
+        "description": "ECommerce.models",
+        "peekOfCode": "class Product(models.Model):\n    name = models.CharField(max_length=100)\n    price = models.DecimalField(max_digits=6, decimal_places=2)\n    description = models.TextField()\n    category = models.ForeignKey(Category, on_delete=models.CASCADE, null=True)\n    image = models.CharField(max_length=255, blank=True, null=True)\n    def __str__(self):\n        return self.name\nclass CartItem(models.Model):\n    product = models.ForeignKey(Product, on_delete=models.CASCADE)",
+        "detail": "ECommerce.models",
+        "documentation": {}
+    },
+    {
+        "label": "CartItem",
+        "kind": 6,
+        "importPath": "ECommerce.models",
+        "description": "ECommerce.models",
+        "peekOfCode": "class CartItem(models.Model):\n    product = models.ForeignKey(Product, on_delete=models.CASCADE)\n    quantity = models.IntegerField(default=1)\n    def total_price(self):\n        return self.product.price * self.quantity",
+        "detail": "ECommerce.models",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "ECommerce.urls",
+        "description": "ECommerce.urls",
+        "peekOfCode": "urlpatterns = [\n    path('', views.home, name='home'),\n    path('product/<int:id>/', views.product_detail, name='product_detail'),\n    path('cart/', views.cart, name='cart'),\n    path('add/<int:id>/', views.add_to_cart, name='add_to_cart'),\n    path('remove/<int:id>/', views.remove_from_cart, name='remove_from_cart'),\n    path('checkout/', views.checkout, name='checkout'),\n]",
+        "detail": "ECommerce.urls",
+        "documentation": {}
+    },
+    {
+        "label": "home",
+        "kind": 2,
+        "importPath": "ECommerce.views",
+        "description": "ECommerce.views",
+        "peekOfCode": "def home(request):\n    products = Product.objects.all()\n    return render(request, 'shop/home.html', {'products': products})\ndef product_detail(request, id):\n    product = get_object_or_404(Product, id=id)\n    return render(request, 'shop/product_detail.html', {'product': product})\ndef add_to_cart(request, id):\n    product = get_object_or_404(Product, id=id)\n    item, created = CartItem.objects.get_or_create(product=product)\n    if not created:",
+        "detail": "ECommerce.views",
+        "documentation": {}
+    },
+    {
+        "label": "product_detail",
+        "kind": 2,
+        "importPath": "ECommerce.views",
+        "description": "ECommerce.views",
+        "peekOfCode": "def product_detail(request, id):\n    product = get_object_or_404(Product, id=id)\n    return render(request, 'shop/product_detail.html', {'product': product})\ndef add_to_cart(request, id):\n    product = get_object_or_404(Product, id=id)\n    item, created = CartItem.objects.get_or_create(product=product)\n    if not created:\n        item.quantity += 1\n    item.save()\n    return redirect('cart')",
+        "detail": "ECommerce.views",
+        "documentation": {}
+    },
+    {
+        "label": "add_to_cart",
+        "kind": 2,
+        "importPath": "ECommerce.views",
+        "description": "ECommerce.views",
+        "peekOfCode": "def add_to_cart(request, id):\n    product = get_object_or_404(Product, id=id)\n    item, created = CartItem.objects.get_or_create(product=product)\n    if not created:\n        item.quantity += 1\n    item.save()\n    return redirect('cart')\ndef cart(request):\n    items = CartItem.objects.all()\n    total = sum(item.total_price() for item in items)",
+        "detail": "ECommerce.views",
+        "documentation": {}
+    },
+    {
+        "label": "cart",
+        "kind": 2,
+        "importPath": "ECommerce.views",
+        "description": "ECommerce.views",
+        "peekOfCode": "def cart(request):\n    items = CartItem.objects.all()\n    total = sum(item.total_price() for item in items)\n    return render(request, 'shop/cart.html', {'items': items, 'total': total})\ndef remove_from_cart(request, id):\n    item = get_object_or_404(CartItem, id=id)\n    item.delete()\n    return redirect('cart')\ndef checkout(request):\n    CartItem.objects.all().delete()",
+        "detail": "ECommerce.views",
+        "documentation": {}
+    },
+    {
+        "label": "remove_from_cart",
+        "kind": 2,
+        "importPath": "ECommerce.views",
+        "description": "ECommerce.views",
+        "peekOfCode": "def remove_from_cart(request, id):\n    item = get_object_or_404(CartItem, id=id)\n    item.delete()\n    return redirect('cart')\ndef checkout(request):\n    CartItem.objects.all().delete()\n    return render(request, 'shop/checkout.html')",
+        "detail": "ECommerce.views",
+        "documentation": {}
+    },
+    {
+        "label": "checkout",
+        "kind": 2,
+        "importPath": "ECommerce.views",
+        "description": "ECommerce.views",
+        "peekOfCode": "def checkout(request):\n    CartItem.objects.all().delete()\n    return render(request, 'shop/checkout.html')",
+        "detail": "ECommerce.views",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "mydev.asgi",
+        "description": "mydev.asgi",
+        "peekOfCode": "application = get_asgi_application()",
+        "detail": "mydev.asgi",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\n# Quick-start development settings - unsuitable for production\n# See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/\n# SECURITY WARNING: keep the secret key used in production secret!\nSECRET_KEY = 'django-insecure-+@m4(!_eo2fu=f2^+uu4$^=d@7i2txvyfyi!i*^b$q3ii2fuv!'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "SECRET_KEY = 'django-insecure-+@m4(!_eo2fu=f2^+uu4$^=d@7i2txvyfyi!i*^b$q3ii2fuv!'\n# SECURITY WARNING: don't run with debug turned on in production!\nDEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "DEBUG = True\nALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'ECommerce',",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "ALLOWED_HOSTS = []\n# Application definition\nINSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'ECommerce',\n]",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    'django.contrib.admin',\n    'django.contrib.auth',\n    'django.contrib.contenttypes',\n    'django.contrib.sessions',\n    'django.contrib.messages',\n    'ECommerce',\n]\nMIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    'django.middleware.security.SecurityMiddleware',\n    'django.contrib.sessions.middleware.SessionMiddleware',\n    'django.middleware.common.CommonMiddleware',\n    'django.middleware.csrf.CsrfViewMiddleware',\n    'django.contrib.auth.middleware.AuthenticationMiddleware',\n    'django.contrib.messages.middleware.MessageMiddleware',\n    'django.middleware.clickjacking.XFrameOptionsMiddleware',\n]\nROOT_URLCONF = 'ECommerce.urls'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "ROOT_URLCONF = 'ECommerce.urls'\nTEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [BASE_DIR / 'templates'],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        'BACKEND': 'django.template.backends.django.DjangoTemplates',\n        'DIRS': [BASE_DIR / 'templates'],\n        'APP_DIRS': True,\n        'OPTIONS': {\n            'context_processors': [\n                'django.template.context_processors.request',\n                'django.contrib.auth.context_processors.auth',\n                'django.contrib.messages.context_processors.messages',",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "WSGI_APPLICATION = 'dev.wsgi.application'\n# Database\n# https://docs.djangoproject.com/en/6.0/ref/settings/#databases\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Password validation",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "DATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n# Password validation\n# https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators\nAUTH_PASSWORD_VALIDATORS = [\n    {",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_PASSWORD_VALIDATORS",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "AUTH_PASSWORD_VALIDATORS = [\n    {\n        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',\n    },\n    {\n        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',\n    },",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "LANGUAGE_CODE = 'en-us'\nTIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nstaticfiles_storage = 'django.contrib.staticfiles.storage.StaticFilesStorage'\nSTATICFILES_DIRS = [\n    BASE_DIR / 'static'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "TIME_ZONE = 'UTC'\nUSE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nstaticfiles_storage = 'django.contrib.staticfiles.storage.StaticFilesStorage'\nSTATICFILES_DIRS = [\n    BASE_DIR / 'static'\n]",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nstaticfiles_storage = 'django.contrib.staticfiles.storage.StaticFilesStorage'\nSTATICFILES_DIRS = [\n    BASE_DIR / 'static'\n]\nMEDIA_URL = 'media/'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "USE_TZ = True\n# Static files (CSS, JavaScript, Images)\n# https://docs.djangoproject.com/en/6.0/howto/static-files/\nSTATIC_URL = 'static/'\nstaticfiles_storage = 'django.contrib.staticfiles.storage.StaticFilesStorage'\nSTATICFILES_DIRS = [\n    BASE_DIR / 'static'\n]\nMEDIA_URL = 'media/'\nMEDIA_ROOT =BASE_DIR / 'media'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATIC_URL",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "STATIC_URL = 'static/'\nstaticfiles_storage = 'django.contrib.staticfiles.storage.StaticFilesStorage'\nSTATICFILES_DIRS = [\n    BASE_DIR / 'static'\n]\nMEDIA_URL = 'media/'\nMEDIA_ROOT =BASE_DIR / 'media'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "staticfiles_storage",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "staticfiles_storage = 'django.contrib.staticfiles.storage.StaticFilesStorage'\nSTATICFILES_DIRS = [\n    BASE_DIR / 'static'\n]\nMEDIA_URL = 'media/'\nMEDIA_ROOT =BASE_DIR / 'media'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "STATICFILES_DIRS",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "STATICFILES_DIRS = [\n    BASE_DIR / 'static'\n]\nMEDIA_URL = 'media/'\nMEDIA_ROOT =BASE_DIR / 'media'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MEDIA_URL",
+        "kind": 5,
+        "importPath": "mydev.settings",
+        "description": "mydev.settings",
+        "peekOfCode": "MEDIA_URL = 'media/'\nMEDIA_ROOT =BASE_DIR / 'media'",
+        "detail": "mydev.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "mydev.urls",
+        "description": "mydev.urls",
+        "peekOfCode": "urlpatterns = [\n    path('admin/', admin.site.urls),\n    path('', include('ECommerce.urls')),\n]\nif settings.DEBUG:\n    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)",
+        "detail": "mydev.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "mydev.wsgi",
+        "description": "mydev.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "mydev.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "manage",
+        "description": "manage",
+        "peekOfCode": "def main():\n    \"\"\"Run administrative tasks.\"\"\"\n    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'mydev.settings')\n    try:\n        from django.core.management import execute_from_command_line\n    except ImportError as exc:\n        raise ImportError(\n            \"Couldn't import Django. Are you sure it's installed and \"\n            \"available on your PYTHONPATH environment variable? Did you \"\n            \"forget to activate a virtual environment?\"",
+        "detail": "manage",
+        "documentation": {}
+    }
+]
